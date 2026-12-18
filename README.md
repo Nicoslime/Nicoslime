@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Anthony.
 
-<!--
-**Nicoslime/Nicoslime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante y actualmente estoy aprendiendo sobre programación y desarrollo de videojuegos.
 
-Here are some ideas to get you started:
+También me interesa el modelado 3D, área que estoy explorando con Autodesk 3ds Max.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+En este perfil comparto algunos de mis proyectos, prácticas y cosas que voy aprendiendo durante mi formación.
+
+## Tecnologías e intereses
+- HTML y CSS
+- JavaScript
+- Desarrollo de videojuegos
+- Modelado 3D con 3ds Max
+
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/anthony-espinoza-dev)
